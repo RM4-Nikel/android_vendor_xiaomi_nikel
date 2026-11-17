@@ -129,12 +129,10 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nikel/proprietary/lib/lib3a.so:system/lib/lib3a.so \
     vendor/xiaomi/nikel/proprietary/lib/lib3a_sample.so:system/lib/lib3a_sample.so \
     vendor/xiaomi/nikel/proprietary/lib/libClearMotionFW.so:system/lib/libClearMotionFW.so \
-    vendor/xiaomi/nikel/proprietary/lib/libETC1.so:system/lib/libETC1.so \
     vendor/xiaomi/nikel/proprietary/lib/libFaceGrade.so:system/lib/libFaceGrade.so \
     vendor/xiaomi/nikel/proprietary/lib/libFaceProc.so:system/lib/libFaceProc.so \
     vendor/xiaomi/nikel/proprietary/lib/libJpgDecPipe.so:system/lib/libJpgDecPipe.so \
     vendor/xiaomi/nikel/proprietary/lib/libJpgEncPipe.so:system/lib/libJpgEncPipe.so \
-    vendor/xiaomi/nikel/proprietary/lib/libLLVM.so:system/lib/libLLVM.so \
     vendor/xiaomi/nikel/proprietary/lib/libMcClient.so:system/lib/libMcClient.so \
     vendor/xiaomi/nikel/proprietary/lib/libMtkOmxAdpcmDec.so:system/lib/libMtkOmxAdpcmDec.so \
     vendor/xiaomi/nikel/proprietary/lib/libMtkOmxAdpcmEnc.so:system/lib/libMtkOmxAdpcmEnc.so \
@@ -147,16 +145,11 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nikel/proprietary/lib/libMtkOmxVdecEx.so:system/lib/libMtkOmxVdecEx.so \
     vendor/xiaomi/nikel/proprietary/lib/libMtkOmxVenc.so:system/lib/libMtkOmxVenc.so \
     vendor/xiaomi/nikel/proprietary/lib/libMtkOmxVorbisEnc.so:system/lib/libMtkOmxVorbisEnc.so \
-    vendor/xiaomi/nikel/proprietary/lib/libRS.so:system/lib/libRS.so \
-    vendor/xiaomi/nikel/proprietary/lib/libRScpp.so:system/lib/libRScpp.so \
     vendor/xiaomi/nikel/proprietary/lib/libSonyIMX230PdafLibrary.so:system/lib/libSonyIMX230PdafLibrary.so \
     vendor/xiaomi/nikel/proprietary/lib/libSwJpgCodec.so:system/lib/libSwJpgCodec.so \
     vendor/xiaomi/nikel/proprietary/lib/lib_fpc_tac_shared.so:system/lib/lib_fpc_tac_shared.so \
     vendor/xiaomi/nikel/proprietary/lib/libaal.so:system/lib/libaal.so \
     vendor/xiaomi/nikel/proprietary/lib/libaed.so:system/lib/libaed.so \
-    vendor/xiaomi/nikel/proprietary/lib/libandroid.so:system/lib/libandroid.so \
-    vendor/xiaomi/nikel/proprietary/lib/libandroid_runtime.so:system/lib/libandroid_runtime.so \
-    vendor/xiaomi/nikel/proprietary/lib/libandroidfw.so:system/lib/libandroidfw.so \
     vendor/xiaomi/nikel/proprietary/lib/libantradio.so:system/lib/libantradio.so \
     vendor/xiaomi/nikel/proprietary/lib/libarcsoft_beauty_shot.so:system/lib/libarcsoft_beauty_shot.so \
     vendor/xiaomi/nikel/proprietary/lib/libaudio_param_parser.so:system/lib/libaudio_param_parser.so \
@@ -165,8 +158,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nikel/proprietary/lib/libaudiocustparam.so:system/lib/libaudiocustparam.so \
     vendor/xiaomi/nikel/proprietary/lib/libaudiodcrflt.so:system/lib/libaudiodcrflt.so \
     vendor/xiaomi/nikel/proprietary/lib/libaudiosetting.so:system/lib/libaudiosetting.so \
-    vendor/xiaomi/nikel/proprietary/lib/libbcc.so:system/lib/libbcc.so \
-    vendor/xiaomi/nikel/proprietary/lib/libbcinfo.so:system/lib/libbcinfo.so \
     vendor/xiaomi/nikel/proprietary/lib/libbessound_hd_mtk.so:system/lib/libbessound_hd_mtk.so \
     vendor/xiaomi/nikel/proprietary/lib/libblisrc.so:system/lib/libblisrc.so \
     vendor/xiaomi/nikel/proprietary/lib/libblisrc32.so:system/lib/libblisrc32.so \
@@ -235,33 +226,23 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nikel/proprietary/lib/libfeatureio.featurefactory.so:system/lib/libfeatureio.featurefactory.so \
     vendor/xiaomi/nikel/proprietary/lib/libfile_op.so:system/lib/libfile_op.so \
     vendor/xiaomi/nikel/proprietary/lib/libfmcust.so:system/lib/libfmcust.so \
-    vendor/xiaomi/nikel/proprietary/lib/libft2.so:system/lib/libft2.so \
     vendor/xiaomi/nikel/proprietary/lib/libgas.so:system/lib/libgas.so \
     vendor/xiaomi/nikel/proprietary/lib/libged.so:system/lib/libged.so \
     vendor/xiaomi/nikel/proprietary/lib/libgem.so:system/lib/libgem.so \
     vendor/xiaomi/nikel/proprietary/lib/libgf_algo.so:system/lib/libgf_algo.so \
     vendor/xiaomi/nikel/proprietary/lib/libgpu_aux.so:system/lib/libgpu_aux.so \
     vendor/xiaomi/nikel/proprietary/lib/libgralloc_extra.so:system/lib/libgralloc_extra.so \
-    vendor/xiaomi/nikel/proprietary/lib/libharfbuzz_ng.so:system/lib/libharfbuzz_ng.so \
     vendor/xiaomi/nikel/proprietary/lib/libhdrproc.so:system/lib/libhdrproc.so \
     vendor/xiaomi/nikel/proprietary/lib/libhwm.so:system/lib/libhwm.so \
-    vendor/xiaomi/nikel/proprietary/lib/libhwui.so:system/lib/libhwui.so \
-    vendor/xiaomi/nikel/proprietary/lib/libicui18n.so:system/lib/libicui18n.so \
     vendor/xiaomi/nikel/proprietary/lib/libimageio.so:system/lib/libimageio.so \
     vendor/xiaomi/nikel/proprietary/lib/libimageio_plat_drv.so:system/lib/libimageio_plat_drv.so \
     vendor/xiaomi/nikel/proprietary/lib/libimageio_plat_pipe.so:system/lib/libimageio_plat_pipe.so \
-    vendor/xiaomi/nikel/proprietary/lib/libimg_utils.so:system/lib/libimg_utils.so \
-    vendor/xiaomi/nikel/proprietary/lib/libinput.so:system/lib/libinput.so \
-    vendor/xiaomi/nikel/proprietary/lib/libinputflinger.so:system/lib/libinputflinger.so \
     vendor/xiaomi/nikel/proprietary/lib/libion_mtk.so:system/lib/libion_mtk.so \
-    vendor/xiaomi/nikel/proprietary/lib/libjpeg.so:system/lib/libjpeg.so \
     vendor/xiaomi/nikel/proprietary/lib/libm4u.so:system/lib/libm4u.so \
     vendor/xiaomi/nikel/proprietary/lib/libmal.so:system/lib/libmal.so \
     vendor/xiaomi/nikel/proprietary/lib/libmdfx.so:system/lib/libmdfx.so \
-    vendor/xiaomi/nikel/proprietary/lib/libmemtrack.so:system/lib/libmemtrack.so \
     vendor/xiaomi/nikel/proprietary/lib/libmfllcore.so:system/lib/libmfllcore.so \
     vendor/xiaomi/nikel/proprietary/lib/libmhalImageCodec.so:system/lib/libmhalImageCodec.so \
-    vendor/xiaomi/nikel/proprietary/lib/libminikin.so:system/lib/libminikin.so \
     vendor/xiaomi/nikel/proprietary/lib/libmmsdkservice.so:system/lib/libmmsdkservice.so \
     vendor/xiaomi/nikel/proprietary/lib/libmnl.so:system/lib/libmnl.so \
     vendor/xiaomi/nikel/proprietary/lib/libmorpho_easy_hdr.so:system/lib/libmorpho_easy_hdr.so \
@@ -279,31 +260,19 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nikel/proprietary/lib/libmtkshifter.so:system/lib/libmtkshifter.so \
     vendor/xiaomi/nikel/proprietary/lib/libmtksqlite3_android.so:system/lib/libmtksqlite3_android.so \
     vendor/xiaomi/nikel/proprietary/lib/libmtksqlite3_custom.so:system/lib/libmtksqlite3_custom.so \
-    vendor/xiaomi/nikel/proprietary/lib/libnativebridge.so:system/lib/libnativebridge.so \
     vendor/xiaomi/nikel/proprietary/lib/libnvram.so:system/lib/libnvram.so \
     vendor/xiaomi/nikel/proprietary/lib/libnvram_daemon_callback.so:system/lib/libnvram_daemon_callback.so \
     vendor/xiaomi/nikel/proprietary/lib/libnvram_platform.so:system/lib/libnvram_platform.so \
     vendor/xiaomi/nikel/proprietary/lib/libnvram_sec.so:system/lib/libnvram_sec.so \
     vendor/xiaomi/nikel/proprietary/lib/libnvramagentclient.so:system/lib/libnvramagentclient.so \
-    vendor/xiaomi/nikel/proprietary/lib/libpdfium.so:system/lib/libpdfium.so \
     vendor/xiaomi/nikel/proprietary/lib/libperfservicenative.so:system/lib/libperfservicenative.so \
-    vendor/xiaomi/nikel/proprietary/lib/libpowermanager.so:system/lib/libpowermanager.so \
     vendor/xiaomi/nikel/proprietary/lib/libpq_prot.so:system/lib/libpq_prot.so \
     vendor/xiaomi/nikel/proprietary/lib/libpqservice.so:system/lib/libpqservice.so \
-    vendor/xiaomi/nikel/proprietary/lib/libprocessgroup.so:system/lib/libprocessgroup.so \
-    vendor/xiaomi/nikel/proprietary/lib/libradio.so:system/lib/libradio.so \
-    vendor/xiaomi/nikel/proprietary/lib/libradio_metadata.so:system/lib/libradio_metadata.so \
     vendor/xiaomi/nikel/proprietary/lib/librilmtk.so:system/lib/librilmtk.so \
-    vendor/xiaomi/nikel/proprietary/lib/librilutils.so:system/lib/librilutils.so \
     vendor/xiaomi/nikel/proprietary/lib/librrc.so:system/lib/librrc.so \
-    vendor/xiaomi/nikel/proprietary/lib/libsonivox.so:system/lib/libsonivox.so \
-    vendor/xiaomi/nikel/proprietary/lib/libsoundtrigger.so:system/lib/libsoundtrigger.so \
     vendor/xiaomi/nikel/proprietary/lib/libspeech_enh_lib.so:system/lib/libspeech_enh_lib.so \
-    vendor/xiaomi/nikel/proprietary/lib/libsqlite.so:system/lib/libsqlite.so \
     vendor/xiaomi/nikel/proprietary/lib/libstagefrighthw.so:system/lib/libstagefrighthw.so \
-    vendor/xiaomi/nikel/proprietary/lib/libtinycompress.so:system/lib/libtinycompress.so \
     vendor/xiaomi/nikel/proprietary/lib/libtouchfilter.so:system/lib/libtouchfilter.so \
-    vendor/xiaomi/nikel/proprietary/lib/libusbhost.so:system/lib/libusbhost.so \
     vendor/xiaomi/nikel/proprietary/lib/libvc1dec_sa.ca7.so:system/lib/libvc1dec_sa.ca7.so \
     vendor/xiaomi/nikel/proprietary/lib/libvcodec_oal.so:system/lib/libvcodec_oal.so \
     vendor/xiaomi/nikel/proprietary/lib/libvcodec_utility.so:system/lib/libvcodec_utility.so \
@@ -421,7 +390,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nikel/proprietary/lib64/libimageio_plat_drv.so:system/lib64/libimageio_plat_drv.so \
     vendor/xiaomi/nikel/proprietary/lib64/libimageio_plat_pipe.so:system/lib64/libimageio_plat_pipe.so \
     vendor/xiaomi/nikel/proprietary/lib64/libion_mtk.so:system/lib64/libion_mtk.so \
-    vendor/xiaomi/nikel/proprietary/lib64/libjpeg.so:system/lib64/libjpeg.so \
     vendor/xiaomi/nikel/proprietary/lib64/libm4u.so:system/lib64/libm4u.so \
     vendor/xiaomi/nikel/proprietary/lib64/libmal.so:system/lib64/libmal.so \
     vendor/xiaomi/nikel/proprietary/lib64/libmdfx.so:system/lib64/libmdfx.so \
@@ -444,14 +412,11 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nikel/proprietary/lib64/libnvram_sec.so:system/lib64/libnvram_sec.so \
     vendor/xiaomi/nikel/proprietary/lib64/libnvramagentclient.so:system/lib64/libnvramagentclient.so \
     vendor/xiaomi/nikel/proprietary/lib64/libperfservicenative.so:system/lib64/libperfservicenative.so \
-    vendor/xiaomi/nikel/proprietary/lib64/libpowermanager.so:system/lib64/libpowermanager.so \
     vendor/xiaomi/nikel/proprietary/lib64/libpq_prot.so:system/lib64/libpq_prot.so \
     vendor/xiaomi/nikel/proprietary/lib64/libpqservice.so:system/lib64/libpqservice.so \
     vendor/xiaomi/nikel/proprietary/lib64/librilmtk.so:system/lib64/librilmtk.so \
-    vendor/xiaomi/nikel/proprietary/lib64/librilutils.so:system/lib64/librilutils.so \
     vendor/xiaomi/nikel/proprietary/lib64/libspeech_enh_lib.so:system/lib64/libspeech_enh_lib.so \
     vendor/xiaomi/nikel/proprietary/lib64/libstagefrighthw.so:system/lib64/libstagefrighthw.so \
-    vendor/xiaomi/nikel/proprietary/lib64/libtinycompress.so:system/lib64/libtinycompress.so \
     vendor/xiaomi/nikel/proprietary/lib64/libvcodec_utility.so:system/lib64/libvcodec_utility.so \
     vendor/xiaomi/nikel/proprietary/lib64/libvcodecdrv.so:system/lib64/libvcodecdrv.so \
     vendor/xiaomi/nikel/proprietary/lib64/mtk-ril.so:system/lib64/mtk-ril.so \
