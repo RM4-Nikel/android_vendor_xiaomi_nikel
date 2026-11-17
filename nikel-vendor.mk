@@ -33,6 +33,16 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nikel/proprietary/etc/firmware/WMT_SOC.cfg:system/etc/firmware/WMT_SOC.cfg \
     vendor/xiaomi/nikel/proprietary/etc/firmware/dsp_1_ulwctg_n.bin:system/etc/firmware/dsp_1_ulwctg_n.bin \
     vendor/xiaomi/nikel/proprietary/etc/firmware/modem_1_ulwctg_n.img:system/etc/firmware/modem_1_ulwctg_n.img \
+    vendor/xiaomi/nikel/proprietary/etc/firmware/mt6631/mt6631_fm_v1_coeff.bin:system/etc/firmware/mt6631/mt6631_fm_v1_coeff.bin \
+    vendor/xiaomi/nikel/proprietary/etc/firmware/mt6631/mt6631_fm_v1_patch.bin:system/etc/firmware/mt6631/mt6631_fm_v1_patch.bin \
+    vendor/xiaomi/nikel/proprietary/etc/firmware/mt6631/mt6631_fm_v2_coeff.bin:system/etc/firmware/mt6631/mt6631_fm_v2_coeff.bin \
+    vendor/xiaomi/nikel/proprietary/etc/firmware/mt6631/mt6631_fm_v3_coeff.bin:system/etc/firmware/mt6631/mt6631_fm_v3_coeff.bin \
+    vendor/xiaomi/nikel/proprietary/etc/firmware/mt6631/mt6631_fm_v3_patch.bin:system/etc/firmware/mt6631/mt6631_fm_v3_patch.bin \
+    vendor/xiaomi/nikel/proprietary/etc/firmware/mt6631/mt6631_fm_v4_coeff.bin:system/etc/firmware/mt6631/mt6631_fm_v4_coeff.bin \
+    vendor/xiaomi/nikel/proprietary/etc/firmware/mt6631/mt6631_fm_v4_patch.bin:system/etc/firmware/mt6631/mt6631_fm_v4_patch.bin \
+    vendor/xiaomi/nikel/proprietary/etc/firmware/mt6631/mt6631_fm_v5_coeff.bin:system/etc/firmware/mt6631/mt6631_fm_v5_coeff.bin \
+    vendor/xiaomi/nikel/proprietary/etc/firmware/mt6631/mt6631_fm_v5_patch.bin:system/etc/firmware/mt6631/mt6631_fm_v5_patch.bin \
+    vendor/xiaomi/nikel/proprietary/etc/fmr/mt6631_fm_cust.cfg:system/etc/fmr/mt6631_fm_cust.cfg \
     vendor/xiaomi/nikel/proprietary/lib/egl/libGLES_mali.so:system/lib/egl/libGLES_mali.so \
     vendor/xiaomi/nikel/proprietary/lib/hw/audio.primary.mt6797.so:system/lib/hw/audio.primary.mt6797.so \
     vendor/xiaomi/nikel/proprietary/lib/hw/camera.mt6797.so:system/lib/hw/camera.mt6797.so \
@@ -149,6 +159,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nikel/proprietary/lib/libfeature_vfb.so:system/lib/libfeature_vfb.so \
     vendor/xiaomi/nikel/proprietary/lib/libfeatureio.featurefactory.so:system/lib/libfeatureio.featurefactory.so \
     vendor/xiaomi/nikel/proprietary/lib/libfile_op.so:system/lib/libfile_op.so \
+    vendor/xiaomi/nikel/proprietary/lib/libfmcust.so:system/lib/libfmcust.so \
     vendor/xiaomi/nikel/proprietary/lib/libft2.so:system/lib/libft2.so \
     vendor/xiaomi/nikel/proprietary/lib/libgas.so:system/lib/libgas.so \
     vendor/xiaomi/nikel/proprietary/lib/libged.so:system/lib/libged.so \
@@ -311,6 +322,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nikel/proprietary/lib64/libfeature_eis.so:system/lib64/libfeature_eis.so \
     vendor/xiaomi/nikel/proprietary/lib64/libfeature_vfb.so:system/lib64/libfeature_vfb.so \
     vendor/xiaomi/nikel/proprietary/lib64/libfeatureio.featurefactory.so:system/lib64/libfeatureio.featurefactory.so \
+    vendor/xiaomi/nikel/proprietary/lib64/libfmcust.so:system/lib64/libfmcust.so \
     vendor/xiaomi/nikel/proprietary/lib64/libgas.so:system/lib64/libgas.so \
     vendor/xiaomi/nikel/proprietary/lib64/libged.so:system/lib64/libged.so \
     vendor/xiaomi/nikel/proprietary/lib64/libgem.so:system/lib64/libgem.so \

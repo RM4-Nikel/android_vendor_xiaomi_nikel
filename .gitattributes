@@ -1,0 +1,4 @@
+*.so binary
+*.bin binary
+*.drbin binary
+*.tlbin binary
