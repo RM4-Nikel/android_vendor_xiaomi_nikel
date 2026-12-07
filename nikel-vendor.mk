@@ -272,6 +272,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nikel/proprietary/lib/librrc.so:system/lib/librrc.so \
     vendor/xiaomi/nikel/proprietary/lib/libspeech_enh_lib.so:system/lib/libspeech_enh_lib.so \
     vendor/xiaomi/nikel/proprietary/lib/libstagefrighthw.so:system/lib/libstagefrighthw.so \
+    vendor/xiaomi/nikel/proprietary/lib/libthermalalgo.so:system/lib/libthermalalgo.so \
     vendor/xiaomi/nikel/proprietary/lib/libtouchfilter.so:system/lib/libtouchfilter.so \
     vendor/xiaomi/nikel/proprietary/lib/libvc1dec_sa.ca7.so:system/lib/libvc1dec_sa.ca7.so \
     vendor/xiaomi/nikel/proprietary/lib/libvcodec_oal.so:system/lib/libvcodec_oal.so \
