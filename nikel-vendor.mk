@@ -256,6 +256,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nikel/proprietary/lib/libmtkcam.featurepipe.streaming.so:system/lib/libmtkcam.featurepipe.streaming.so \
     vendor/xiaomi/nikel/proprietary/lib/libmtkcamera_client.so:system/lib/libmtkcamera_client.so \
     vendor/xiaomi/nikel/proprietary/lib/libmtkjpeg.so:system/lib/libmtkjpeg.so \
+    vendor/xiaomi/nikel/proprietary/lib/libmtcloader.so:system/lib/libmtcloader.so \
     vendor/xiaomi/nikel/proprietary/lib/libmtklimiter.so:system/lib/libmtklimiter.so \
     vendor/xiaomi/nikel/proprietary/lib/libmtkshifter.so:system/lib/libmtkshifter.so \
     vendor/xiaomi/nikel/proprietary/lib/libmtksqlite3_android.so:system/lib/libmtksqlite3_android.so \
