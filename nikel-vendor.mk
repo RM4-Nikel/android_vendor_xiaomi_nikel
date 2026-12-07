@@ -83,6 +83,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nikel/proprietary/app/mcRegistry/gf_ta.axf:system/app/mcRegistry/gf_ta.axf \
     vendor/xiaomi/nikel/proprietary/bin/ccci_fsd:system/bin/ccci_fsd \
     vendor/xiaomi/nikel/proprietary/bin/ccci_mdinit:system/bin/ccci_mdinit \
+    vendor/xiaomi/nikel/proprietary/bin/gsm0710muxd:system/bin/gsm0710muxd \
     vendor/xiaomi/nikel/proprietary/bin/fingerprintd:system/bin/fingerprintd \
     vendor/xiaomi/nikel/proprietary/bin/goodixfingerprintd:system/bin/goodixfingerprintd \
     vendor/xiaomi/nikel/proprietary/bin/mcDriverDaemon:system/bin/mcDriverDaemon \
