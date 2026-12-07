@@ -94,6 +94,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nikel/proprietary/bin/thermald:system/bin/thermald \
     vendor/xiaomi/nikel/proprietary/bin/thermalloadalgod:system/bin/thermalloadalgod \
     vendor/xiaomi/nikel/proprietary/bin/wmt_loader:system/bin/wmt_loader \
+    vendor/xiaomi/nikel/proprietary/bin/6620_launcher:system/bin/6620_launcher \
     vendor/xiaomi/nikel/proprietary/etc/firmware/ANT_RAM_CODE_CONN_V1.BIN:system/etc/firmware/ANT_RAM_CODE_CONN_V1.BIN \
     vendor/xiaomi/nikel/proprietary/etc/firmware/MNL.bin:system/etc/firmware/MNL.bin \
     vendor/xiaomi/nikel/proprietary/etc/firmware/ROMv3_patch_1_0_hdr.bin:system/etc/firmware/ROMv3_patch_1_0_hdr.bin \
