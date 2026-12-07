@@ -425,3 +425,10 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nikel/proprietary/lib64/libvcodecdrv.so:system/lib64/libvcodecdrv.so \
     vendor/xiaomi/nikel/proprietary/lib64/mtk-ril.so:system/lib64/mtk-ril.so \
     vendor/xiaomi/nikel/proprietary/xbin/mnld:system/xbin/mnld
+
+# Secondary modem control and inter-RIL RPC.
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/nikel/proprietary/bin/viarild:system/bin/viarild \
+    vendor/xiaomi/nikel/proprietary/lib/libc2kril.so:system/lib/libc2kril.so \
+    vendor/xiaomi/nikel/proprietary/lib/libviatelecom-withuim-ril.so:system/lib/libviatelecom-withuim-ril.so \
+    vendor/xiaomi/nikel/proprietary/lib64/librpcril.so:system/lib64/librpcril.so
