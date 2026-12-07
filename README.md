@@ -21,3 +21,24 @@ To verify an unmodified stock import, run the following.
     python3 device/xiaomi/nikel/tools/audit-vendor.py /path/to/stock-dump
 
 The hash audit reports intentional binary modifications as differences.
+
+## Validated device state — 2026-12-08
+
+The matching full LineageOS 13 ZIP was installed through TWRP without wiping
+Data. Wi-Fi at 5 GHz, internet, LTE registration and two-way voice audio were
+confirmed on the phone without a post-call hang. Device-side logs confirm the
+DSP/modem speech on/off acknowledgements and no modem reset in the capture.
+See the device repository `validation/2026-12-08-installed-zip.md` for scope.
+
+Keep the complete speech bundle: stock audio HAL, libaudio_param_parser,
+libaudiosetting, libfvaudio_call (ARM32 and ARM64), aurisys_param (default and
+b6a), audio_em.xml and audio_param tables. The device tree additionally selects
+stock speech support libraries, SPM firmware/loader and IPI/property permissions.
+The GSM/C2K mux, RIL and proxy files must match their device init/socket policy.
+Never distribute private factory NVRAM, NVDATA, IMEI or subscriber logs.
+
+Русский: полный ZIP проверен на телефоне после установки без очистки Data:
+Wi-Fi 5 ГГц, интернет, LTE и звонки со звуком в обе стороны работают.
+Сохранять полный стоковый аудиокомплект и соответствующие init/SELinux правила
+из device. Слот 2, входящие/экстренные вызовы, Bluetooth/headset и чистая
+установка отдельно не проверялись.
