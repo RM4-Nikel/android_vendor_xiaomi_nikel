@@ -452,3 +452,10 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nikel/proprietary/etc/firmware/pcm_sodi_by_mp1.bin:system/etc/firmware/pcm_sodi_by_mp1.bin \
     vendor/xiaomi/nikel/proprietary/etc/firmware/pcm_deepidle.bin:system/etc/firmware/pcm_deepidle.bin \
     vendor/xiaomi/nikel/proprietary/etc/firmware/pcm_deepidle_by_mp1.bin:system/etc/firmware/pcm_deepidle_by_mp1.bin
+
+# Stock Aurisys speech processing bundle.
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/nikel/proprietary/lib/libfvaudio_call.so:system/lib/libfvaudio_call.so \
+    vendor/xiaomi/nikel/proprietary/lib64/libfvaudio_call.so:system/lib64/libfvaudio_call.so \
+    vendor/xiaomi/nikel/proprietary/etc/aurisys_param/FV-SAM-MTK2_call.dat:system/etc/aurisys_param/FV-SAM-MTK2_call.dat \
+    vendor/xiaomi/nikel/proprietary/etc/aurisys_param/b6a/FV-SAM-MTK2_call.dat:system/etc/aurisys_param/b6a/FV-SAM-MTK2_call.dat
