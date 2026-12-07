@@ -439,3 +439,16 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nikel/proprietary/lib64/librilproxy.so:system/lib64/librilproxy.so \
     vendor/xiaomi/nikel/proprietary/lib64/librilproxyutils.so:system/lib64/librilproxyutils.so \
     vendor/xiaomi/nikel/proprietary/lib64/mtk-rilproxy.so:system/lib64/mtk-rilproxy.so
+
+# Stock SPM firmware for MT6797 power management.
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/nikel/proprietary/bin/spm_loader:system/bin/spm_loader \
+    vendor/xiaomi/nikel/proprietary/etc/firmware/pcm_suspend.bin:system/etc/firmware/pcm_suspend.bin \
+    vendor/xiaomi/nikel/proprietary/etc/firmware/pcm_suspend_by_mp1.bin:system/etc/firmware/pcm_suspend_by_mp1.bin \
+    vendor/xiaomi/nikel/proprietary/etc/firmware/pcm_vcorefs_lpm.bin:system/etc/firmware/pcm_vcorefs_lpm.bin \
+    vendor/xiaomi/nikel/proprietary/etc/firmware/pcm_vcorefs_hpm.bin:system/etc/firmware/pcm_vcorefs_hpm.bin \
+    vendor/xiaomi/nikel/proprietary/etc/firmware/pcm_vcorefs_ultra.bin:system/etc/firmware/pcm_vcorefs_ultra.bin \
+    vendor/xiaomi/nikel/proprietary/etc/firmware/pcm_sodi.bin:system/etc/firmware/pcm_sodi.bin \
+    vendor/xiaomi/nikel/proprietary/etc/firmware/pcm_sodi_by_mp1.bin:system/etc/firmware/pcm_sodi_by_mp1.bin \
+    vendor/xiaomi/nikel/proprietary/etc/firmware/pcm_deepidle.bin:system/etc/firmware/pcm_deepidle.bin \
+    vendor/xiaomi/nikel/proprietary/etc/firmware/pcm_deepidle_by_mp1.bin:system/etc/firmware/pcm_deepidle_by_mp1.bin
