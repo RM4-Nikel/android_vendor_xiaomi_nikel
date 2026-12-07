@@ -432,3 +432,10 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nikel/proprietary/lib/libc2kril.so:system/lib/libc2kril.so \
     vendor/xiaomi/nikel/proprietary/lib/libviatelecom-withuim-ril.so:system/lib/libviatelecom-withuim-ril.so \
     vendor/xiaomi/nikel/proprietary/lib64/librpcril.so:system/lib64/librpcril.so
+
+# Framework frontend for the paired GSM/C2K RILs.
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/nikel/proprietary/bin/rilproxy:system/bin/rilproxy \
+    vendor/xiaomi/nikel/proprietary/lib64/librilproxy.so:system/lib64/librilproxy.so \
+    vendor/xiaomi/nikel/proprietary/lib64/librilproxyutils.so:system/lib64/librilproxyutils.so \
+    vendor/xiaomi/nikel/proprietary/lib64/mtk-rilproxy.so:system/lib64/mtk-rilproxy.so
