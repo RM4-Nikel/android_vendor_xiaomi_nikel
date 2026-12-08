@@ -582,3 +582,9 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/nikel/proprietary/lib64/libfvaudio_call.so:system/lib64/libfvaudio_call.so \
     vendor/xiaomi/nikel/proprietary/etc/aurisys_param/FV-SAM-MTK2_call.dat:system/etc/aurisys_param/FV-SAM-MTK2_call.dat \
     vendor/xiaomi/nikel/proprietary/etc/aurisys_param/b6a/FV-SAM-MTK2_call.dat:system/etc/aurisys_param/b6a/FV-SAM-MTK2_call.dat
+
+# Stock offline charging components.
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/nikel/proprietary/bin/fuelgauged:system/bin/fuelgauged \
+    vendor/xiaomi/nikel/proprietary/bin/kpoc_charger:system/bin/kpoc_charger \
+    vendor/xiaomi/nikel/proprietary/lib/libshowlogo.so:system/lib/libshowlogo.so

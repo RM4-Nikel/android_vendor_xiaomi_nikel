@@ -42,3 +42,18 @@ Wi-Fi 5 ГГц, интернет, LTE и звонки со звуком в об�
 Сохранять полный стоковый аудиокомплект и соответствующие init/SELinux правила
 из device. Слот 2, входящие/экстренные вызовы, Bluetooth/headset и чистая
 установка отдельно не проверялись.
+
+## Offline charging components — 2026-12-08
+
+Added unmodified stock ARM32 kpoc_charger, fuelgauged and libshowlogo.so.
+The matching device change copies executable entrypoints into the Boot ramdisk
+and starts them only in charger mode with separate enforcing SELinux domains.
+Keep the System copies and matching device init, fstab and policy together.
+The user confirmed the offline battery display, normal startup and charging.
+This change is not yet included in a newly built full ZIP. See device
+`validation/2026-12-08-offline-charging.md` for hashes and test limits.
+
+Русский: добавлены неизменённые стоковые компоненты офлайн-зарядки MTK.
+Нужны соответствующие изменения device (ramdisk, init, fstab и SELinux).
+Пользователь подтвердил экран батареи, обычную загрузку и зарядку.
+Новый полный ZIP с этим исправлением пока не собирался.
